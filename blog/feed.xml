@@ -5,7 +5,46 @@
     <link>https://gao-duan.github.io/blog/</link>
     <description>长跑、图形学、读书、写作与科技。随口聊聊，认真记录。</description>
     <language>zh-cn</language>
-    <item><title>谈论 AI 对 xx 的影响之前</title><link>https://gao-duan.github.io/blog/2026/11/05/before-discussing-ai.html</link><guid>https://gao-duan.github.io/blog/2026/11/05/before-discussing-ai.html</guid><pubDate>Thu, 05 Nov 2026 15:50:33 +0800</pubDate><description><![CDATA[<p><a href="https://blog.yitianshijie.net/2026/01/19/5928/">李如一</a>：</p>
+    <item><title>讨论需要直面复杂性</title><link>https://gao-duan.github.io/blog/2026/11/13/discussion-requires-complexity.html</link><guid>https://gao-duan.github.io/blog/2026/11/13/discussion-requires-complexity.html</guid><pubDate>Fri, 13 Nov 2026 14:03:31 +0800</pubDate><description><![CDATA[<p><a href="https://cn.nytimes.com/technology/20261113/heres-the-latest/zh-hant/">关于黄仁勋（Jensen Huang）近期的一系列事件</a>包含诸多「新闻爆点」：</p>
+<ul>
+<li>桃色（出轨、先后涉及多人、女间谍）</li>
+<li>国际政治（中美竞争、AI 革命 or 泡沫、美国党争、中期选举）</li>
+<li>社会文化（在美华人、亚裔、种族歧视、与下属的不正当关系、夫妻忠诚）</li>
+<li>……</li>
+</ul>
+<p>对于这样复杂、真实的事件，每个人的关注点自然不尽相同，对每个具体问题的偏好和立场亦有分野。</p>
+<p>这本是应有之理。真实世界本就如此复杂，有着不同动机、立场和知识背景的人们交织其中，<strong>讨论之前需要承认并尊重这种复杂性</strong>。</p>
+<p>但在当下，意识到在「恶人终会咎由自取」和「圣人惨遭无端迫害」两个简化而极端的观点之间存在中间地带，似乎是一件稀缺的事情。</p>
+<p>在问题 A 上持相同观点，并不意味着在 B 上也可以达成一致；反之亦然。可惜当下的公众讨论没有留下这样的土壤。</p>
+<hr>
+<p>于我而言，以下几点是明确的：</p>
+<ul>
+<li><strong>出轨是错误且可耻的</strong>，不论你贫穷还是富有，是男性还是女性，是异性恋还是同性恋。</li>
+<li><strong>NVIDIA 公司和 AI 产业是否会因此崩溃是无所谓的</strong>。如果某个行业因为一个人的离职而崩解（即使 TA 是 Jensen Huang、Steve Jobs、Elon Musk——你可以列上任何你认为不可或缺的个人），那这个行业本身也早就在破裂的边缘。</li>
+<li><strong>Jensen Huang 对 GPU、芯片、AI 等相关行业发展做出了重要贡献。</strong></li>
+<li><strong>从其共事者</strong>（同事、合作方、投资人；当然，这些 source 本身就带有 bias）<strong>的反馈来看，Jensen Huang 是一位好的企业家、合伙人、上司</strong>，有着杰出的技术和商业判断力。</li>
+</ul>
+<p>其他两点暂且存疑：</p>
+<ul>
+<li>
+<p>关于此次离任是否出于种族歧视：</p>
+<ul>
+<li>两个事实：黄仁勋是一位华裔男性企业高管、创始人；由于近期事件，他已被迫<a href="https://live.euronext.com/en/financial-news/nvidia-ceo-jensen-huang-resigns-blow-ai-boom-he-helped-foster">卸任 CEO，并退出董事会</a>。</li>
+<li>一方面，有类似案例，非亚裔的白人高管也由于和下属维持不正当关系而<a href="https://www.abc.net.au/news/2019-11-04/mcdonalds-ceo-fired-over-relationship-with-employee/11669098">被解雇</a>或<a href="https://www.investing.com/news/stock-market-news/intel-ceo-resigns-after-probe-into-relationship-with-employee-1502316">辞职</a>。</li>
+<li>另一方面，也存在相反案例，诸多大公司高管、创始人在出轨或性丑闻曝光后仍<a href="https://www.investing.com/news/stock-market-news/american-media-says-it-acted-lawfully-in-reporting-on-amazons-bezos-1774238">安然</a><a href="https://www.investing.com/news/technology-news/amazon-ceo-jeff-bezos-to-move-to-role-of-executive-chair-in-third-quarter-2407011">无恙</a>。</li>
+<li>争议关键还在于<strong>流程合规性和信息透明度</strong>，可能只能在后续听证和调查中辨明。</li>
+<li>在具体事实之外的叫嚣则只是每个人在展示自己的屁股，和本次事件发生了什么其实无关。屁股是不用展示出来给我们看的，毕竟我们也不是肛肠科医生。</li>
+</ul>
+</li>
+<li>
+<p>关于这件事情背后的政治力量（间谍、中美、党争……）：</p>
+<ul>
+<li>是间谍吗？当下没有定论；由于国际政治的张力，未来估计也很难达成共识。</li>
+<li>芯片出口管制、AI 领域的中美竞争则是更广泛的问题，与近期事件的关联是否密切，仍存疑。</li>
+<li>一系列曝光发生在中期选举民主党大胜之后，是巧合吗？政治压力有多少？哪方势力参与？同样，回答这些问题需要信息的公开与透明。</li>
+</ul>
+</li>
+</ul>]]></description></item> <item><title>谈论 AI 对 xx 的影响之前</title><link>https://gao-duan.github.io/blog/2026/11/05/before-discussing-ai.html</link><guid>https://gao-duan.github.io/blog/2026/11/05/before-discussing-ai.html</guid><pubDate>Thu, 05 Nov 2026 15:50:33 +0800</pubDate><description><![CDATA[<p><a href="https://blog.yitianshijie.net/2026/01/19/5928/">李如一</a>：</p>
 <blockquote>
 <p>在不談及 AI 的條件下談創作兩小時。能做到這點，方可談 AI 對創作的影響。</p>
 </blockquote>
