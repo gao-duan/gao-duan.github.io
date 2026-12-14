@@ -424,12 +424,6 @@ html[data-theme-preference="dark"] .theme-menu__glyph::before {
   text-wrap: pretty;
 }
 
-/* Script classification affects rhythm only; it does not guess a language. */
-:is(.post-content, .e-content) p[data-prose="latin"] {
-  line-height: 1.7;
-  hyphens: manual;
-}
-
 /* Shared heading rhythm also takes precedence over series stylesheets. */
 body :is(.post-content, .e-content) :is(h2, h3, h4, h5, h6) {
   line-height: 1.5;
