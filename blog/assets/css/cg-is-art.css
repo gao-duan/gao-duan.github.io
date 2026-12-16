@@ -1,0 +1,117 @@
+/* Only loaded by 体素世界. Keep the essay in the blog's regular type. */
+.voxel-group {
+  margin: clamp(4rem, 9vw, 7rem) 0 2.6rem;
+  text-align: center;
+}
+
+.voxel-work {
+  margin-block: 0 clamp(4rem, 9vw, 7rem);
+  scroll-margin-top: 2rem;
+}
+
+.voxel-work h3 {
+  margin: 0 0 1.4rem;
+  font-size: 1.12em;
+  text-align: center;
+}
+
+.voxel-work h3 a {
+  border-bottom-width: 1px;
+  padding-bottom: .15em;
+}
+
+/* Keep the gallery action close to the film, apart from the verse. */
+.voxel-link {
+  margin-top: .35rem;
+  font-size: .84em;
+  text-align: end;
+}
+
+.voxel-link a {
+  display: inline-block;
+  padding-block: .35em .08em;
+  border-bottom-width: 1px;
+  color: var(--text-color);
+}
+
+.voxel-link span {
+  margin-inline-start: .22em;
+}
+
+.sea-poem {
+  margin: clamp(1.6rem, 4vw, 2.6rem) auto 0;
+  font-size: clamp(.875rem, .86em, 1rem);
+  color: #727272;
+  letter-spacing: .045em;
+  line-height: 2.05;
+  text-align: center;
+  break-inside: avoid;
+}
+
+html[data-theme="dark"] .sea-poem {
+  color: #aca8a2;
+}
+
+.post-content .sea-poem p {
+  margin-block: 0;
+  text-wrap: balance;
+}
+
+.sea-poem p + p {
+  padding-top: .95em;
+}
+
+.sea-poem a {
+  color: inherit;
+  border-bottom-width: 1px;
+}
+
+.voxel-film a {
+  display: block;
+  position: relative;
+  border: 0;
+}
+
+.voxel-work :is(img, video) {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.voxel-film [hidden] {
+  display: none !important;
+}
+
+.voxel-film[data-player] a::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #1119 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M13 10L23 16L13 22Z' fill='white'/%3E%3C/svg%3E") center/cover;
+}
+
+.voxel-film[data-seen] a::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M9 15a7 7 0 1 1 1 5M9 15v-5m0 5h5' fill='none' stroke='white' stroke-width='1.75' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+
+.voxel-film a:is(:hover, :focus-visible)::after {
+  background-color: #111c;
+}
+
+@media (max-width: 540px) {
+  .voxel-film, .sea-poem { margin-inline: -20px; }
+  .sea-poem { letter-spacing: .02em; }
+}
+
+@media print {
+  .voxel-film a::after { display: none; }
+  .voxel-work h3 { break-after: avoid; }
+}
