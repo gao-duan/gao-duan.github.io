@@ -77,7 +77,7 @@ function view(next,i=0){
  if(next!=='single'&&mode==='single')disposeSpecimen();
  mode=next;step=i;frame.classList.toggle('square',mode==='scale'||mode==='single');
  const data=edition.works[key], type={primary:'main',collection:'elements'}[mode];
- movie=data.movies.includes(type)?key+'/'+type+'.mp4':'';
+ movie=data.movies.includes(type)?'https://media.gao-duan.com/voxel-art/'+key+'/'+type+'.mp4':'';
  controls();
  if(mode==='primary'){
   image(still(key==='ant'?'detail':'wide'),names[key]);
