@@ -57,4 +57,68 @@
     video.addEventListener('webkitendfullscreen', finish);
     document.addEventListener('fullscreenchange', finish);
   }
+
+  // Leave direct MP4 links for feed readers and browsers without dialogs.
+  const notes = document.querySelectorAll('.voxel-poem a[data-place]');
+  const dialog = document.createElement('dialog');
+  if (!notes.length || !dialog.showModal) return;
+  dialog.className = 'voxel-note';
+  dialog.innerHTML = `
+    <video muted playsinline></video>
+    <footer>
+      <span></span>
+      <button type="button" autofocus>播放</button>
+      <button type="button">关闭</button>
+    </footer>`;
+  document.body.append(dialog);
+  const clip = dialog.querySelector('video');
+  const caption = dialog.querySelector('span');
+  const [toggle, close] = dialog.querySelectorAll('button');
+  let opener;
+
+  function playClip() {
+    clip.play().catch(() => {
+      // Keep the play button available when the browser blocks playback.
+      if (clip.error && dialog.open) {
+        dialog.close();
+        location.href = opener.href;
+      }
+    });
+  }
+
+  for (const link of notes) {
+    const whenAndWhere = link.dataset.place + ' ' + link.dataset.date;
+    link.setAttribute('aria-haspopup', 'dialog');
+    link.title = '播放实拍短片 · ' + whenAndWhere;
+    link.addEventListener('click', event => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button > 0) return;
+      event.preventDefault();
+      for (const film of films) film.querySelector('video').pause();
+      opener = link;
+      const label = link.textContent + ' · ' + whenAndWhere;
+      dialog.setAttribute('aria-label', label);
+      clip.setAttribute('aria-label', label);
+      caption.textContent = whenAndWhere;
+      toggle.textContent = '播放';
+      clip.src = link.href;
+      dialog.showModal();
+      playClip();
+    });
+  }
+
+  toggle.addEventListener('click', () => clip.paused ? playClip() : clip.pause());
+  clip.addEventListener('click', () => toggle.click());
+  clip.addEventListener('play', () => { toggle.textContent = '暂停'; });
+  clip.addEventListener('pause', () => { toggle.textContent = '播放'; });
+  clip.addEventListener('ended', () => { toggle.textContent = '重看'; });
+  close.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => {
+    clip.pause();
+    clip.removeAttribute('src');
+    clip.load();
+    opener.focus({preventScroll: true});
+  });
 })();

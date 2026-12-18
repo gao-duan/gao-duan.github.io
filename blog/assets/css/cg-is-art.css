@@ -38,7 +38,7 @@
   margin-inline-start: .22em;
 }
 
-.sea-poem {
+.voxel-poem {
   margin: clamp(1.6rem, 4vw, 2.6rem) auto 0;
   font-size: clamp(.875rem, .86em, 1rem);
   color: #727272;
@@ -48,22 +48,83 @@
   break-inside: avoid;
 }
 
-html[data-theme="dark"] .sea-poem {
+html[data-theme="dark"] .voxel-poem {
   color: #aca8a2;
 }
 
-.post-content .sea-poem p {
+.post-content .voxel-poem p {
   margin-block: 0;
   text-wrap: balance;
 }
 
-.sea-poem p + p {
+.voxel-poem p + p {
   padding-top: .95em;
 }
 
-.sea-poem a {
+.voxel-poem a {
   color: inherit;
   border-bottom-width: 1px;
+}
+
+.voxel-poem a[data-place] {
+  padding-block: .18em;
+  border-bottom: 1px dotted currentColor;
+}
+
+.voxel-poem a[data-place]:is(:hover, :focus-visible) {
+  border-bottom-style: solid;
+  color: var(--heading-color);
+}
+
+/* The poem stays in place while a reader looks at a field recording. */
+.voxel-note {
+  padding: 0;
+  border: 0;
+  max-width: calc(100vw - 40px);
+  background: var(--page-background);
+  color: var(--text-color);
+  font-size: .875rem;
+}
+
+.voxel-note::backdrop { background: rgb(15 16 18 / 48%); }
+html:has(.voxel-note[open]) { overflow: hidden; }
+
+.voxel-note video {
+  width: auto;
+  max-width: min(480px, 100vw - 40px);
+  max-height: min(280px, 100dvh - 76px);
+  margin: 0 auto;
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.voxel-note footer {
+  display: flex;
+  align-items: center;
+  padding: 0 .5em 0 1em;
+}
+
+.voxel-note span {
+  margin-right: auto;
+  letter-spacing: .025em;
+  word-spacing: .25em;
+  white-space: nowrap;
+}
+
+.voxel-note button {
+  min-height: 44px;
+  padding: 0 .65em;
+  font: inherit;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.voxel-note button:is(:hover, :focus-visible) {
+  text-decoration: underline;
+  text-underline-offset: .3em;
+  outline-offset: -4px;
 }
 
 .voxel-film a {
@@ -107,8 +168,8 @@ html[data-theme="dark"] .sea-poem {
 }
 
 @media (max-width: 540px) {
-  .voxel-film, .sea-poem { margin-inline: -20px; }
-  .sea-poem { letter-spacing: .02em; }
+  .voxel-film, .voxel-poem { margin-inline: -20px; }
+  .voxel-poem { letter-spacing: .02em; }
 }
 
 @media print {

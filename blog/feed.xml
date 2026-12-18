@@ -154,7 +154,7 @@
 <p>在跑车这个例子里，GPT 还参考了实车照片。&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
 </li>
 </ol>
-</div>]]></description></item> <item><title>CG-Is-Art (2/x) 体素世界</title><link>https://gao-duan.github.io/blog/2026/12/15/cg-is-art-voxel-world.html</link><guid>https://gao-duan.github.io/blog/2026/12/15/cg-is-art-voxel-world.html</guid><pubDate>Tue, 15 Dec 2026 23:20:08 +0800</pubDate><description><![CDATA[<p><link rel="stylesheet" href="/blog/assets/css/cg-is-art.css"></p>
+</div>]]></description></item> <item><title>CG-Is-Art (2/x) 体素世界</title><link>https://gao-duan.github.io/blog/2026/12/15/cg-is-art-voxel-world.html</link><guid>https://gao-duan.github.io/blog/2026/12/15/cg-is-art-voxel-world.html</guid><pubDate>Tue, 15 Dec 2026 23:20:08 +0800</pubDate><description><![CDATA[<p><link rel="stylesheet" href="/blog/assets/css/cg-is-art.css?v=f0548152e5"></p>
 <h2>引子</h2>
 <p>三维模型有诸多表示方法，多边形网格、点云、体素等不一而足。然而，这些方法都服务于图形学内部的管线，而非面向普通人欣赏。</p>
 <p>哇，「流畅的布线」、「精美的贴图」…… 此类感慨只会出现在图形学从业者口中。<br>
@@ -177,7 +177,7 @@
 <div class="voxel-link">
   <a href="https://gao-duan.github.io/assets/voxel-art/index.html#sea" aria-label="在展厅查看完整作品《海的记忆》">在展厅查看完整作品 <span aria-hidden="true">→</span></a>
 </div>
-<div class="sea-poem">
+<div class="voxel-poem">
 <p>大海总是让人流连，止不住<a href="/blog/2025/10/13/001454.html">胡思乱想</a>。<br>
 思绪随浪花远去。<br>
 海一直翻涌，不知它记得些什么？</p>
@@ -195,6 +195,14 @@
 </div>
 <div class="voxel-link">
   <a href="https://gao-duan.github.io/assets/voxel-art/index.html#ant" aria-label="在展厅查看完整作品《黑与白》">在展厅查看完整作品 <span aria-hidden="true">→</span></a>
+</div>
+<div class="voxel-poem">
+<p>小时候，我们是家中的<a href="https://gao-duan.github.io/blog/uploads/2026/cg-is-art/chengdu-panda.mp4" data-place="成都" data-date="2026年4月" aria-label="熊猫，播放成都实拍短片">熊猫</a><br>
+长大后，却慢慢变成了<a href="https://gao-duan.github.io/blog/uploads/2026/cg-is-art/ningbo-ants.mp4" data-place="宁波" data-date="2026年10月" aria-label="工蚁，播放宁波实拍短片">工蚁</a><br>
+该忧伤吗？<br>
+该愤慨吗？</p>
+<p>最要紧的是<br>
+重新从流水线上找回自我</p>
 </div>
 </section>
 <section class="voxel-work" id="goodall">
@@ -228,7 +236,7 @@
   <a href="https://gao-duan.github.io/assets/voxel-art/index.html#machine" aria-label="在展厅查看完整作品《摩登之摩登时代》">在展厅查看完整作品 <span aria-hidden="true">→</span></a>
 </div>
 </section>
-<script defer src="/blog/assets/js/cg-is-art.js"></script>]]></description></item> <item><title>CG-Is-Art (1/x) 开篇</title><link>https://gao-duan.github.io/blog/2026/12/15/cg-is-art-intro.html</link><guid>https://gao-duan.github.io/blog/2026/12/15/cg-is-art-intro.html</guid><pubDate>Tue, 15 Dec 2026 23:20:02 +0800</pubDate><description><![CDATA[<p>「CG 完了」，人们如是说。</p>
+<script defer src="/blog/assets/js/cg-is-art.js?v=03d7ae3997"></script>]]></description></item> <item><title>CG-Is-Art (1/x) 开篇</title><link>https://gao-duan.github.io/blog/2026/12/15/cg-is-art-intro.html</link><guid>https://gao-duan.github.io/blog/2026/12/15/cg-is-art-intro.html</guid><pubDate>Tue, 15 Dec 2026 23:20:02 +0800</pubDate><description><![CDATA[<p>「CG 完了」，人们如是说。</p>
 <p>从 Neural-aided CG 到 Neural + CG，再到 Neural-only，整个旅程也不过短短数年。每次范式跃迁，除了带来短期「论文」井喷外，繁华背后也会隐隐地透露出「CG 未来在哪里」的悲观气息。</p>
 <p>近期，自 GPT-6 Astra 始，前沿 LLM 在 CG 和 3D 的各个领域（3D 生成、物理、渲染）都展示出惊人的能力，以及更加惊人的进步迭代速度。</p>
 <p>AI 一路高歌，似乎也是送给 CG 的一曲悲歌。CG 不是第一个受到 AI 浪潮冲击的领域，也必然不是最后一个。</p>
