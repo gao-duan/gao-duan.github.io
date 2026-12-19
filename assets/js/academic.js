@@ -147,7 +147,7 @@ document.addEventListener("DOMContentLoaded", function () {
     pendingNavigationUpdate = false;
     var threshold = header.getBoundingClientRect().bottom + 32;
     var current = homeLink;
-    // Home covers the profile and services before the first navigation section.
+    // Home covers the profile before the first navigation section.
     sections.forEach(function (item) {
       if (item.section.getBoundingClientRect().top <= threshold) {
         current = item.link;
@@ -221,6 +221,7 @@ document.addEventListener("DOMContentLoaded", function () {
       if (returnFocus) { playButton.focus({ preventScroll: true }); }
     }
     showPoster();
+    poster.addEventListener("click", function () { playButton.click(); });
     playButton.addEventListener("click", function () {
       poster.hidden = true;
       playButton.hidden = true;
