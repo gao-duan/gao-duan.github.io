@@ -5,7 +5,77 @@
     <link>https://gao-duan.github.io/blog/</link>
     <description>长跑、图形学、读书、写作与科技。随口聊聊，认真记录。</description>
     <language>zh-cn</language>
-    <item><title>浅谈深圳 100 充电宝争议</title><link>https://gao-duan.github.io/blog/2026/12/31/shenzhen-100-power-bank.html</link><guid>https://gao-duan.github.io/blog/2026/12/31/shenzhen-100-power-bank.html</guid><pubDate>Thu, 31 Dec 2026 11:13:36 +0800</pubDate><description><![CDATA[<ol>
+    <item><title>2026 镜中映照自我</title><link>https://gao-duan.github.io/blog/2027/01/02/reflections-2026.html</link><guid>https://gao-duan.github.io/blog/2027/01/02/reflections-2026.html</guid><pubDate>Sat, 02 Jan 2027 18:15:49 +0800</pubDate><description><![CDATA[<p>2026 年度关键词我想非 AI 莫属。但站在新年这样特别的时间点，我反而更想要强调「人」的价值。</p>
+<p style="padding-block-start:1.9em">AI 像一面镜子，照出我们是谁。</p>
+<p style="padding-block-start:1.9em">如神谕般的智能降临人间，迫使我们思索，什么是每个人、乃至于全人类的稀缺性？再进一步，我们必须依赖于某种独一无二的、优于他者的特质，才有存在的意义吗？</p>
+<p>智力变得不再稀缺。我们是时候抛下优绩主义的枷锁，重新赤裸裸地直面世界、体验人生。</p>
+<p>AI 让我们能做很多事情。但我们更应该区分哪些是能够做的？哪些才是应该做的。</p>
+<p style="padding-block-start:1.9em">年终总结，我认为应该由自己来做。于是有下面的啰唆。</p>
+<h2 style="padding-block-start:calc(1.9em / 1.5)">跑步</h2>
+<p>首先不能免俗，列一些数字：</p>
+<ul>
+<li>2026 年累计 3,465 公里，爬升 10,821 米，291 个小时。</li>
+<li>2026 两项突破：10 km 破 40 分钟，<a href="https://gao-duan.github.io/blog/2026/12/05/zhaoqing-marathon-2026.html">马拉松破三小时</a>。</li>
+<li>从 2021 到 2026, 累计 1,587 小时，距离 16,141 公里（绕地球 2/5 圈，北京到上海直线距离的 15 倍），爬升 72,396 米（8 座珠峰）。</li>
+</ul>
+<p style="padding-block-start:1.9em">数字之外的收获其实更大。</p>
+<p>一是与跑步的关系更加健康，不再执着于机械地完成训练计划，而是积极感受身体的反馈，让跑步自然地变成生活的一部分，长久地陪伴下去。</p>
+<p>二是不再沉迷于新潮的装备和跑鞋，跑步本是简单的运动，跑鞋舒适而轻快，衣服速干又耐用，如此便够了。</p>
+<h2 style="padding-block-start:calc(1.9em / 1.5)">生活</h2>
+<p>两点体会。</p>
+<p>一是对抗消费主义，重新掌握生活的主动。不再想象获得物品后的乐趣，精简冗余的物品，更好地享受与已有物品的相处。</p>
+<p>断舍离掉了 iPad Pro 13 inch 全套后，并没有感受到缺少了某件设备。反而更好地利用了 iPhone 和 Mac。跑表也从旗舰级的 Garmin Fenix 8 换成入门款 Coros Pace 4，更加简单、轻便，数据虽然少了，但或许我们本身也不需要这么多指标。</p>
+<p style="padding-block-start:1.9em">二是体会到家事（家务）和琐事就是生活本身的重要部分，而不是应该尽力抛开的事情。烹饪、收纳、清洁等等都是与家人的珍贵互动，也是生活的温度。生活没有目的地，也不讲求效率。正是这些琐事，把「生活」这样空虚的概念落到实处，变成每分每秒流转的经历。</p>
+<h2 style="padding-block-start:calc(1.9em / 1.5)">软件</h2>
+<p>AI 时代人人可以随手做软件。软件行业在走向消亡吗？过去被人们推崇的精心打磨的软件，如今还值得珍视吗？</p>
+<p>我仍然喜欢好的软件，从中可以感受到创作者的用心打磨，也会从中感受到作者传达的某种设计哲学。使用软件的过程，也是和创作者对话的过程。</p>
+<p style="padding-block-start:1.9em">以下是一些我日常使用且推荐的应用。</p>
+<p>跨平台：</p>
+<ul>
+<li>NetNewsWire：RSS 阅读器。Reeder 作者 Silvio Rizzi 的重心似乎转向了新版聚合式阅读器，和我使用习惯不符，遂转向开源软件 NetNewsWire，其作者 Brent Simmons 仍在积极维护。我在使用中发现一处与 URL 编码有关的 bug（影响 BBC Chinese 的大多数文章的拉取）。我在 GitHub 提 issue 后，不到一周就收到修复，体验甚佳。</li>
+<li>Things：To-do 管理工具。简单、克制、优美。</li>
+<li>iA Writer：长文写作工具。亦是简单、优美的典范。</li>
+<li>Obsidian：短文写作和管理。<a href="https://stephango.com/file-over-app">File Over App</a> 的设计理念，当下更应该珍视。</li>
+</ul>
+<p style="padding-block-start:1.9em">iOS 平台：</p>
+<ul>
+<li>Halide Mark III：拍照，抛弃掉苹果自带的锐化、提亮等处理。</li>
+</ul>
+<p style="padding-block-start:1.9em">Mac 平台：</p>
+<ul>
+<li>Find Any File：Finder 和 常见 Launcher 的文件搜索功能通常慢且不够可靠，FAF 值得信赖，但需要仔细配置检索目录范围、递归深度等。</li>
+<li>Sindre Sorhus 系列软件：Supercharge、Pure Paste。</li>
+<li>Keyboard Maestro：自动化 Workflow，相较于 Apple Shortcuts 更为可靠。</li>
+<li>Less is More， 只做一件事情，但把它做好的代表：ImageOptim 图片压缩、HyperKey 全局修饰键、Shottr 屏幕截图、AltTab 窗口切换、Rectangle Pro 窗口管理。</li>
+</ul>
+<p style="padding-block-start:1.9em">Apple TV：</p>
+<ul>
+<li>Infuse：影音管理及播放。</li>
+</ul>
+<h2 style="padding-block-start:calc(1.9em / 1.5)">读书</h2>
+<p>AI 带来诸多坏的变化，但一大益处便是外文书籍翻译。尤其是一些因为不可抗力不可能被翻译的书目。</p>
+<p style="padding-block-start:1.9em">今年翻开了很多书，但说来惭愧，很多都没有读完。以下书籍仍然值得记录和推荐：</p>
+<ul>
+<li>Apple in China （蘋果在中國）：从苹果公司开始，理解中美科技产业链的复杂关系。</li>
+<li>机器停止运转：科幻往往是现实的预言。本书不长，来自 <a href="https://stephango.com/the-machine-stops">Obsidian CEO Steph Ango 推荐</a>。</li>
+<li>神话（斯蒂芬·弗莱系列）：观《奥德赛》电影后，对希腊神话产生兴趣，于是找来补补课。</li>
+<li>佛陀的启示 (顾法严居士译)：Dimlau 在博文<a href="https://kaix.in/2026/0816/">《什么是真正的痛苦》</a> 中提到佛教「我执」的概念，第一次听到这个概念还是在梁文道先生出版的同名随笔集。于是心生好奇，便找到本书。</li>
+</ul>
+<p style="padding-block-start:1.9em">暑期和家人一起去了新疆旅行，借此契机，试着从不同角度，了解这片土地。</p>
+<ul>
+<li>Eurasian Crossroads （欧亚十字路口）</li>
+<li>我的阿勒泰</li>
+</ul>
+<p style="padding-block-start:1.9em">今年看了两部颇为喜爱的日剧、电影，<a href="https://gao-duan.github.io/blog/2026/11/01/until-the-t-shirt-dries.html">《直到 T 恤干了为止》</a>和<a href="https://gao-duan.github.io/blog/2026/12/20/perfect-days.html">《完美的日子》</a>。也读了几本日本的书籍。</p>
+<ul>
+<li>离岛</li>
+<li>旅行之木</li>
+<li>还是要抱着温暖的锅子说晚安</li>
+<li>金阁寺</li>
+</ul>
+<h2 style="padding-block-start:calc(1.9em / 1.5)">旅行</h2>
+<p>今年和家人一起，看了更大的世界。AI 不能代替我们体验，也不能代替我们爱家人。</p>
+<p>按时间顺序，哈尔滨、成都、湛江、新疆、宁波、肇庆、盐城。</p>]]></description></item> <item><title>浅谈深圳 100 充电宝争议</title><link>https://gao-duan.github.io/blog/2026/12/31/shenzhen-100-power-bank.html</link><guid>https://gao-duan.github.io/blog/2026/12/31/shenzhen-100-power-bank.html</guid><pubDate>Thu, 31 Dec 2026 11:13:36 +0800</pubDate><description><![CDATA[<ol>
 <li>不支持无线充电的充电宝，没有充电线自然无法正常使用。中英文版本不严格一致、mAh单位写错等，是赛事方的失误，但这并不改变以上事实。</li>
 <li>强装检查安排在赛前还是终点，各有利弊。赛前严格检查，可以避免参赛者「浪费」体力，也可以更好地保障参赛者的安全。终点执行，可以约束参赛者中途丢弃强装。说到底，每个人才是自身安全的第一责任人。为什么总是要依赖别人或某个组织来为你检查呢？</li>
 <li>充电宝是否应该被列入强装？见仁见智。但如果有异议，应该赛前提出，或拒绝参赛，而非赛后争辩。说到底，一个充电宝、一条充电线有多重呢？重于生命安全吗？对轻量化的极致追求，究竟应该止于何处？</li>
@@ -2364,9 +2434,6 @@ Cantonese: 班裏來了一個插班生，好高，好像不是我們這個年紀
 🇹🇼</p>]]></description></item> <item><title>周末宝安</title><link>https://gao-duan.github.io/blog/2023/12/16/151700.html</link><guid>https://gao-duan.github.io/blog/2023/12/16/151700.html</guid><pubDate>Sat, 16 Dec 2023 15:17:00 +0800</pubDate><description><![CDATA[<p><img src="/blog/uploads/2025/6bf1001c07.jpg">
 <img src="/blog/uploads/2025/bac479d31f.jpg">
 <img src="/blog/uploads/2025/c7ac7bf9bf.jpg">
-<img src="/blog/uploads/2025/0e91268d75.jpg"></p>]]></description></item> <item><title>云南</title><link>https://gao-duan.github.io/blog/2023/10/01/152000.html</link><guid>https://gao-duan.github.io/blog/2023/10/01/152000.html</guid><pubDate>Sun, 01 Oct 2023 15:20:00 +0800</pubDate><description><![CDATA[<p><img src="/blog/uploads/2025/d5d5638650.jpg">
-<img src="/blog/uploads/2025/51c6d2b95c.jpg">
-<img src="/blog/uploads/2025/dfaab189d8.jpg">
-<img src="/blog/uploads/2025/5103183d1a.jpg"></p>]]></description></item>
+<img src="/blog/uploads/2025/0e91268d75.jpg"></p>]]></description></item>
   </channel>
 </rss>
